@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Badihoui Kamagate — AI Engineer &amp; Data Scientist</title>
+<meta name="description" content="Data Scientist et AI Engineer dans le secteur de l'énergie à Abidjan. Agents IA conversationnels, RAG hybride, applications Django en production, maintenance prédictive et décisionnel géospatial.">
+<meta name="author" content="Badihoui Kamagate">
+
+<!-- Adresse publique du site. À corriger ici (et ici seulement) si le nom
+     de domaine change : ces trois valeurs doivent rester cohérentes. -->
+<link rel="canonical" href="https://badihoui.github.io/">
+<meta property="og:url" content="https://badihoui.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Badihoui Kamagate">
+<meta property="og:title" content="Badihoui Kamagate — AI Engineer &amp; Data Scientist">
+<meta property="og:description" content="Data Scientist et AI Engineer dans le secteur de l'énergie à Abidjan. Agents IA conversationnels, RAG hybride, applications Django en production, maintenance prédictive et décisionnel géospatial.">
+<meta name="twitter:card" content="summary">
+
+<meta name="theme-color" content="#E8EAE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101519" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171C21'/%3E%3Cpath d='M3 24 C9 23 12 22 16 19 C19 16 20 8 23 8 C26 8 27 16 29 20' fill='none' stroke='%23C0703C' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='23' cy='8' r='2.6' fill='%23D6A84A'/%3E%3C/svg%3E">
+
+<link rel="preload" href="assets/fonts/GoText-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Gillius-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+
+<!-- Applique le thème enregistré avant le premier rendu, pour éviter le
+     flash de thème clair au chargement d'une page réglée en sombre. -->
+<script>
+(function(){
+  try{
+    var t = localStorage.getItem('theme');
+    if(t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+  }catch(e){}
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Badihoui Kamagate",
+  "jobTitle": "AI Engineer / Data Scientist",
+  "email": "mailto:kamagatejunior@gmail.com",
+  "telephone": "+2250504600768",
+  "url": "https://badihoui.github.io",
+  "sameAs": [
+    "https://www.linkedin.com/in/badihoui-kamagate/",
+    "https://github.com/Badihoui"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Abidjan",
+    "addressCountry": "CI"
+  },
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Chaire International Data Science Institute — INP-HB / ENSEA / École Polytechnique"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Université Félix Houphouët-Boigny de Cocody"
+    }
+  ],
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Compagnie Ivoirienne d'Électricité"
+  },
+  "knowsAbout": [
+    "Intelligence artificielle générative",
+    "RAG",
+    "LLM",
+    "Machine Learning",
+    "MLOps",
+    "Django",
+    "PostgreSQL",
+    "Analyse géospatiale",
+    "Séries temporelles"
+  ],
+  "knowsLanguage": [
+    "fr",
+    "en"
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <div class="ident">
+      <h1><span class="given">Badihoui</span>Kamagate</h1>
+      <div class="role">AI Engineer · Data Scientist</div>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">
+        <span class="to-dark">Sombre</span><span class="to-light">Clair</span>
+      </button>
+    </div>
+
+    <p class="thesis">Je conçois des systèmes de données qui vont <strong>jusqu'à la mise en production</strong> — pas jusqu'au notebook.</p>
+
+    <figure class="curve">
+      <canvas id="load" aria-label="Courbe de charge journalière type d'un réseau de distribution, avec sa pointe du soir"></canvas>
+      <figcaption>Profil de charge journalier — la pointe du soir, contrainte structurante du réseau de distribution</figcaption>
+    </figure>
+
+    <div class="contact">
+      <span>Abidjan, Côte d'Ivoire</span>
+      <a href="tel:+2250504600768">(+225) 05 04 60 07 68</a>
+      <a href="mailto:kamagatejunior@gmail.com">kamagatejunior@gmail.com</a>
+      <a href="https://www.linkedin.com/in/badihoui-kamagate/" rel="me noopener">LinkedIn</a>
+      <a href="https://github.com/Badihoui" rel="me noopener">GitHub</a>
+      <a href="cv-badihoui-kamagate.pdf" download>CV (PDF)</a>
+    </div>
+  </header>
+
+  <div class="bus">
+
+    <section>
+      <span class="eyebrow">Profil</span>
+      <h2>Modéliser, puis livrer</h2>
+      <p class="lede">Data Scientist diplômé du Master Big Data &amp; Intelligence Artificielle (INP-HB / ENSEA / École Polytechnique), 3 ans en poste dans le secteur de l'énergie en Côte d'Ivoire.</p>
+      <p class="lede">Mon travail couvre la chaîne entière : cadrer un besoin métier avec l'exploitant, construire le modèle ou l'agent, puis le déployer et le maintenir en service. Cette continuité est délibérée — un modèle qui reste dans un notebook ne produit aucune décision.</p>
+      <p class="stack">Python · LLM &amp; RAG · Django · PostgreSQL · Docker · géospatial</p>
+    </section>
+
+    <section>
+      <span class="eyebrow">Expérience</span>
+      <h2>Parcours</h2>
+
+      <article class="role-entry">
+        <div class="role-meta">
+          <div class="role-org">Compagnie Ivoirienne d'Électricité</div>
+          <div class="role-when">Juin 2023 — aujourd'hui</div>
+        </div>
+        <div class="role-title">Cadre Data Analyst / AI Engineer — Sous-Direction de la Recherche Opérationnelle</div>
+
+        <div class="block">
+          <div class="block-head">
+            <h3>Agents IA conversationnels &amp; RAG</h3>
+            <span class="tag live">En service</span>
+          </div>
+          <p>Assistant conversationnel <strong>vocal et textuel en français</strong> permettant aux équipes d'interroger les indicateurs de qualité de fourniture sans passer par une requête ni un tableau de bord.</p>
+          <ul>
+            <li><strong>RAG hybride</strong> — routage entre une base de métriques interrogée en SQL et une recherche documentaire vectorielle, selon la nature de la question.</li>
+            <li><strong>Dialogue</strong> — classification d'intention, demande de clarification quand la question est incomplète, conservation du contexte entre les tours.</li>
+            <li><strong>Garde-fous</strong> — les tentatives d'injection SQL ou de prompt sont refusées explicitement et ne sont jamais routées vers la base.</li>
+            <li><strong>Restitution décisionnelle</strong> — séries mensuelles, comparaisons entre périmètres, classements et cumuls plutôt que valeurs isolées.</li>
+            <li><strong>Évaluation</strong> — rejeu systématique d'une batterie de scénarios métier avant chaque mise en service, y compris les cas limites et les entrées malveillantes.</li>
+          </ul>
+          <p class="stack">RAG hybride · LLM · reconnaissance et synthèse vocale · Python</p>
+        </div>
+
+        <div class="block">
+          <div class="block-head">
+            <h3>Applications métier en production</h3>
+            <span class="tag live">En service</span>
+          </div>
+          <p>Portefeuille d'applications Django conçues, déployées et maintenues pour les directions, chacune remplaçant un circuit de fichiers Excel échangés par courriel.</p>
+          <ul>
+            <li><strong>Analyse des incidents HTA</strong> — digitalisation des fiches d'analyse, périmètre par sous-direction avec cloisonnement strict des données, suivi du taux d'analyse des incidents permanents.</li>
+            <li><strong>Gestion de parc automobile</strong> — référentiels, relevés kilométriques, maintenance et visites techniques, disponibilité temps réel, extractions Excel, API REST documentée et journal d'audit.</li>
+            <li><strong>Tableau de bord qualité de fourniture</strong> — indicateurs de continuité et de temps de coupure, énergie livrée et rendement, détection automatique des incohérences de saisie, rafraîchissement quotidien.</li>
+            <li><strong>Supervision centralisée</strong> — état de santé des applications déployées, historique de disponibilité et alertes, sur un principe de stricte lecture seule : l'outil de supervision ne peut jamais perturber ce qu'il observe.</li>
+          </ul>
+          <p class="stack">Django · Django REST Framework · PostgreSQL · Gunicorn · Nginx · systemd · Docker</p>
+        </div>
+
+        <div class="block">
+          <div class="block-head">
+            <h3>Décisionnel géospatial</h3>
+            <span class="tag">Cartographie réseau</span>
+          </div>
+          <ul>
+            <li><strong>Cartographie HTA/BT</strong> — localisation d'un poste à partir de son libellé, identification des quartiers qu'il alimente par intersection géométrique, point de repère caractérisant chaque zone déduit automatiquement des données cartographiques ouvertes puis corrigeable à la main.</li>
+            <li><strong>Localités électrifiées</strong> — détection à l'échelle nationale selon un rayon configurable, filtrage par zone, région, département et commune, synthèses et exports.</li>
+            <li><strong>Clés de répartition de l'énergie</strong> — méthodologie d'allocation de l'énergie livrée par départ vers les agences <em>en l'absence de données de consommation client</em>, à partir de proxys réseau (nombre de postes, puissance installée, longueur de lignes). Cinq méthodes construites et comparées, la méthode hybride étant retenue et justifiée.</li>
+          </ul>
+          <p class="stack">GeoPandas · QGIS · Leaflet · jointures spatiales · Python</p>
+        </div>
+
+        <div class="block">
+          <div class="block-head">
+            <h3>Prévision &amp; maintenance prédictive</h3>
+            <span class="tag">Modélisation</span>
+          </div>
+          <p>Modèles de prédiction d'incidents sur le réseau et de prévision de séries temporelles, construits avec un suivi d'expériences et une optimisation d'hyperparamètres systématiques — de sorte qu'un résultat puisse être reproduit et défendu, pas seulement obtenu.</p>
+          <p class="stack">Scikit-learn · XGBoost · séries temporelles · MLflow · Optuna</p>
+        </div>
+
+        <div class="block">
+          <div class="block-head">
+            <h3>Encadrement technique</h3>
+            <span class="tag">Encadrement</span>
+          </div>
+          <p>Encadrement d'un <strong>stagiaire ingénieur</strong> sur la modélisation hydrologique des bassins de Taabo et Kossou : cadrage méthodologique, revue de code, et industrialisation MLOps de la chaîne de prévision — modélisation du routage pluie-rivière, calibration et classification des pointes d'apport.</p>
+        </div>
+      </article>
+
+      <article class="role-entry">
+        <div class="role-meta">
+          <div class="role-org">Orange Money Côte d'Ivoire</div>
+          <div class="role-when">Déc. 2022 — Avril 2023</div>
+        </div>
+        <div class="role-title">Stagiaire Data Scientist-Engineer — Fraude et Revenue Assurance</div>
+        <ul>
+          <li>Modèles et contrôles automatisés de <strong>détection de fraude</strong> sur les services en production, avec tableaux de bord de monitoring de l'activité.</li>
+          <li>Extraction et gestion des bases métiers ; production de l'arbre de connaissance client (arbre KYC).</li>
+        </ul>
+      </article>
+
+      <article class="role-entry">
+        <div class="role-meta">
+          <div class="role-org">MTN Côte d'Ivoire</div>
+          <div class="role-when">Avr. 2022 — Oct. 2022</div>
+        </div>
+        <div class="role-title">Stagiaire Data Scientist — Business Intelligence</div>
+        <ul>
+          <li>Modèle de <strong>prévision du Revenu Sortant</strong>, indicateur clé ayant servi de base à l'établissement du budget annuel, complété d'un algorithme de détection de valeurs aberrantes sur cet indicateur.</li>
+          <li>Profiling, segmentation et scoring comportemental des clients, au service de l'amélioration de l'expérience client.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <span class="eyebrow">Hors du cadre professionnel</span>
+      <h2>Projets personnels</h2>
+      <p class="lede">Trois projets menés seul, chacun poussant une compétence que mon poste ne sollicite pas directement.</p>
+
+      <div class="block">
+        <div class="block-head">
+          <h3>BRVM-Quant</h3>
+          <span class="tag">Système multi-agent</span>
+        </div>
+        <p>Système d'analyse de la Bourse Régionale des Valeurs Mobilières suivant un pattern orchestrateur-ouvriers : des agents spécialisés analysent en parallèle le fondamental, le marché et la liquidité des sociétés cotées, puis un orchestrateur rend un verdict argumenté en langage clair.</p>
+        <ul>
+          <li>Deux familles de signaux <strong>explicitement étiquetées</strong> — valeur (rendement du dividende) et momentum (anomalie de volume) — pour que l'utilisateur sache toujours ce qu'il achète.</li>
+          <li>Contrôle d'intégrité des données par <strong>croisement multi-sources</strong> : une donnée n'est retenue comme confirmée que si plusieurs sources concordent, sinon la divergence est signalée et la valeur prudente conservée.</li>
+          <li>Garde-fou de production : en cas d'échec de collecte, le pipeline s'arrête et alerte plutôt que de décider sur des données de repli inventées.</li>
+        </ul>
+        <p class="stack">Python · architecture multi-agent · LLM · collecte et validation de données</p>
+      </div>
+
+      <div class="block">
+        <div class="block-head">
+          <h3>Bootcamp Data Engineering</h3>
+          <span class="tag">Plateforme d'apprentissage</span>
+        </div>
+        <p>Plateforme complète d'apprentissage du Data Engineering, du premier script Python jusqu'au niveau senior : 35 modules et deux projets intégrateurs.</p>
+        <ul>
+          <li>Le contenu vit dans des notebooks — source de vérité unique — importés en base et servis par une API, ce qui sépare proprement la rédaction pédagogique de la mécanique applicative.</li>
+          <li>Terminal, SQL et Python <strong>exécutables directement dans le navigateur</strong>, sans installation préalable pour l'apprenant.</li>
+          <li>Quiz corrigés côté serveur et révision par répétition espacée.</li>
+        </ul>
+        <p class="stack">Django · React · Docker · notebooks Jupyter</p>
+      </div>
+
+      <div class="block">
+        <div class="block-head">
+          <h3>QueryForge</h3>
+          <span class="tag">Apprentissage SQL</span>
+        </div>
+        <p>Plateforme d'apprentissage SQL construite autour de missions d'entreprise narratives — détecter une fraude bancaire, analyser une cyberattaque — plutôt que d'exercices hors sol. La progression suit une véritable montée en compétence, des sélections simples aux fonctions de fenêtrage.</p>
+        <ul>
+          <li>Moteur <strong>SQLite compilé en WebAssembly</strong> : les requêtes s'exécutent entièrement dans le navigateur, sans latence serveur et sans connexion.</li>
+          <li>Assistant LLM en <strong>mode socratique</strong> — il oriente et analyse l'erreur, sans jamais livrer la requête toute faite.</li>
+          <li>Visualisation de la requête écrite sous forme d'arbre de clauses, pour rendre sa structure lisible.</li>
+        </ul>
+        <p class="stack">React 19 · TypeScript · SQLite / WebAssembly · LLM</p>
+      </div>
+    </section>
+
+    <section>
+      <span class="eyebrow">Compétences</span>
+      <h2>Outils</h2>
+      <div class="skills">
+        <div class="skill">
+          <h3>IA générative &amp; LLM</h3>
+          <p>Agents conversationnels, RAG hybride (SQL + vectoriel), LangChain / LangGraph, Pipecat, Deepgram, FAISS / Qdrant, sentence-transformers, prompt engineering, garde-fous et évaluation systématique.</p>
+        </div>
+        <div class="skill">
+          <h3>Machine Learning &amp; MLOps</h3>
+          <p>Scikit-learn, XGBoost, TensorFlow / PyTorch, séries temporelles, MLflow, Optuna, maintenance prédictive, détection d'anomalies.</p>
+        </div>
+        <div class="skill">
+          <h3>Data &amp; Backend</h3>
+          <p>Python, SQL, PySpark, R. Django / Django REST Framework, FastAPI. PostgreSQL, MongoDB, ElasticSearch. Airflow, NiFi, Hive. Docker, Git, Nginx, Gunicorn, Linux.</p>
+        </div>
+        <div class="skill">
+          <h3>Analyse &amp; restitution</h3>
+          <p>Power BI, Tableau, Plotly, Streamlit. Géospatial : GeoPandas, QGIS, Leaflet. Qualité de données. React / Next.js.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <span class="eyebrow">Formation</span>
+      <h2>Origines</h2>
+
+      <div class="minor">
+        <h3>Master Data Science — Big Data et Intelligence Artificielle (BAC+5)</h3>
+        <p>Chaire International Data Science Institute — INP-HB, ENSEA et École Polytechnique. Yamoussoukro, Sept. 2020 — Nov. 2022.</p>
+      </div>
+
+      <div class="minor">
+        <h3>Master 1 &amp; Licence Mathématiques et Applications</h3>
+        <p>Option Probabilités et Statistiques. Université Félix Houphouët-Boigny de Cocody, Abidjan, 2017 — 2019.</p>
+      </div>
+
+      <div class="minor">
+        <h3>Compétitions et travaux académiques</h3>
+        <ul>
+          <li><strong>Défi-IA 2022</strong> — prévision du cumul de pluie journalier sur stations météorologiques : <strong>15<sup>e</sup> sur 100</strong>.</li>
+          <li><strong>Challenge Flight</strong> — prévision du nombre de passagers d'un vol : <strong>4<sup>e</sup> sur 40</strong>.</li>
+          <li>Pipeline ETL avec Airflow ; tableau de bord ElasticSearch sur les journaux de postes de transformation (chef de projet) ; application Shiny de visualisation des accidents à Abidjan ; topic modeling sur données textuelles ; prévision de consommation électrique communale.</li>
+        </ul>
+      </div>
+
+      <div class="minor">
+        <h3>Certifications</h3>
+        <p>DataCamp — Data Engineering for Everyone, Introduction to Python, Introduction to SQL.</p>
+      </div>
+
+      <div class="minor">
+        <h3>Langues</h3>
+        <p>Français — natif. Anglais — intermédiaire.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <span>Badihoui Kamagate — Abidjan, Côte d'Ivoire</span>
+    <span>kamagatejunior@gmail.com</span>
+  </footer>
+</div>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+%-------------------------------------------------------------------------------
+%	SECTION TITLE
+%-------------------------------------------------------------------------------
+\cvsection{Projets personnels}
+
+%-------------------------------------------------------------------------------
+%	CORRECTIF DE GABARIT
+%-------------------------------------------------------------------------------
+% awesome-cv.cls réserve 4 cm aux colonnes « date » et « lieu » de cvhonors.
+% Ces deux colonnes étant vides ici, cela laissait une large bande morte à gauche
+% qui décalait tout le texte. On les réduit pour rendre la largeur au contenu.
+%-------------------------------------------------------------------------------
+\renewenvironment{cvhonors}{%
+  \vspace{\acvSectionContentTopSkip}
+  \vspace{-2mm}
+  \begin{center}
+    \setlength\tabcolsep{0pt}
+    \setlength{\extrarowheight}{0pt}
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} C{0.1cm} L{\textwidth - 0.5cm} R{0.1cm}}
+}{%
+    \end{tabular*}
+  \end{center}
+}
+
+%-------------------------------------------------------------------------------
+%	CONTENT
+%
+%	Règle de tenue : UNE ligne par projet. Ces projets appuient une compétence
+%	que le poste ne sollicite pas — c'est leur seule raison d'être ici, et la
+%	raison pour laquelle ils n'ont pas droit à plus d'une ligne.
+%-------------------------------------------------------------------------------
+\begin{cvhonors}
+
+  \cvhonor
+    {BRVM-Quant} % Position
+    {, système \textbf{multi-agent IA} d'analyse boursière : collecte multi-sources à intégrité croisée, verdict argumenté. \textit{Python, LLM.}} % Committee
+    {} % Location
+    {} % Date(s)
+
+  \cvhonor
+    {Bootcamp Data Engineering} % Position
+    {, plateforme d'apprentissage : 35 modules, terminal SQL/Python en navigateur. \textit{Django, React, Docker.}} % Committee
+    {} % Location
+    {} % Date(s)
+
+  \cvhonor
+    {QueryForge} % Position
+    {, plateforme d'apprentissage SQL : moteur SQLite compilé en \textbf{WebAssembly}, assistant LLM socratique. \textit{React 19, TypeScript.}} % Committee
+    {} % Location
+    {} % Date(s)
+
+\end{cvhonors}

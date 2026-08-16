@@ -1,0 +1,54 @@
+%-------------------------------------------------------------------------------
+%	SECTION TITLE
+%-------------------------------------------------------------------------------
+\cvsection{Compétences techniques}
+
+%-------------------------------------------------------------------------------
+%	CORRECTIF DE GABARIT
+%-------------------------------------------------------------------------------
+% awesome-cv.cls définit la colonne de droite à 0.9\textwidth, ce qui dépasse la
+% largeur de page dès que les libellés de gauche s'allongent : le texte des
+% compétences se retrouve alors tronqué en bout de ligne (« détection d'an... »).
+% On redéfinit l'environnement avec une colonne compatible avec nos libellés.
+%-------------------------------------------------------------------------------
+\renewenvironment{cvskills}{%
+  \vspace{\acvSectionContentTopSkip}
+  \vspace{-2.0mm}
+  \begin{center}
+    \setlength\tabcolsep{1ex}
+    \setlength{\extrarowheight}{0pt}
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} r L{\textwidth * \real{0.74}}}
+}{%
+    \end{tabular*}
+  \end{center}
+}
+
+%-------------------------------------------------------------------------------
+%	CONTENT
+%
+%	Règle de tenue : QUATRE catégories, UNE ligne chacune.
+%	Une compétence ne figure ici que si elle résisterait à une question en
+%	entretien. Sont volontairement absents les acquis implicites (Git, Linux,
+%	Nginx, Excel) : les lister n'ajoute rien et allonge la ligne.
+%	Les langues et certifications ont leur propre bloc — les mêler à la
+%	technique brouillait la lecture des deux.
+%-------------------------------------------------------------------------------
+\begin{cvskills}
+
+  \cvskill
+    {IA générative \& LLM} % Category
+    {Agents conversationnels \textbullet{} RAG hybride SQL + vectoriel \textbullet{} LangGraph \textbullet{} Qdrant \textbullet{} évaluation \& garde-fous} % Skills
+
+  \cvskill
+    {Machine Learning \& MLOps} % Category
+    {Scikit-learn, XGBoost, PyTorch \textbullet{} séries temporelles \textbullet{} détection d'anomalies \textbullet{} MLflow, Optuna} % Skills
+
+  \cvskill
+    {Data \& Backend} % Category
+    {Python, SQL, PySpark \textbullet{} Django / DRF, FastAPI \textbullet{} PostgreSQL, ElasticSearch \textbullet{} Airflow \textbullet{} Docker, Linux} % Skills
+
+  \cvskill
+    {Analyse \& géospatial} % Category
+    {Power BI, Plotly, Streamlit \textbullet{} GeoPandas, QGIS, Leaflet} % Skills
+
+\end{cvskills}

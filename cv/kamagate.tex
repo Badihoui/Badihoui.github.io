@@ -1,0 +1,126 @@
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\usepackage[french]{babel}
+
+% Configure page margins with geometry
+% Marges latérales resserrées à 1.1 cm : chaque ligne gagne quelques caractères,
+% ce qui suffit à faire remonter plusieurs lignes qui débordaient d'un seul mot.
+% C'est du gain de place sans retrait de contenu — à préférer à toute coupe.
+\geometry{left=1.1cm, top=.6cm, right=1.1cm, bottom=.7cm, footskip=.1cm}
+
+% Specify the location of the included fonts
+\fontdir[./fontsAll/]
+
+% Color for highlights
+% Awesome Colors: awesome-emerald, awesome-skyblue, awesome-red, awesome-pink, awesome-orange
+%                 awesome-nephritis, awesome-concrete, %awesome-darknight
+\colorlet{awesome}{awesome-red}
+% Uncomment if you would like to specify your own color
+% \definecolor{awesome}{HTML}{CA63A8}
+
+% Colors for text
+% Uncomment if you would like to specify your own color
+% \definecolor{darktext}{HTML}{414141}
+% \definecolor{text}{HTML}{333333}
+% \definecolor{graytext}{HTML}{5D5D5D}
+% \definecolor{lighttext}{HTML}{999999}
+
+% Set false if you don't want to highlight section with awesome color
+\setbool{acvSectionColorHighlight}{false}
+
+% Espacement resserré : nécessaire pour tenir la contrainte d'une seule page
+% sans réduire le contenu. Valeurs d'origine : 3mm et 2.5mm.
+% Avec sept sections, chaque dixième de millimètre retiré ici vaut près d'une
+% ligne de texte gagnée en bas de page — c'est le levier le moins coûteux.
+\renewcommand{\acvSectionTopSkip}{1.5mm}
+\renewcommand{\acvSectionContentTopSkip}{1.3mm}
+
+% If you would like to change the social information separator from a pipe (|) to something else
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+%-------------------------------------------------------------------------------
+%	CORRECTIF DE GABARIT — hiérarchie de l'en-tête
+%-------------------------------------------------------------------------------
+% Ce fork d'awesome-cv.cls compose le POSTE en 25 pt et le NOM en 10 pt, soit
+% l'inverse de la hiérarchie attendue : le nom est ce qu'un recruteur cherche
+% en premier, et ce sous quoi il classera le dossier. On rétablit nom > poste.
+%
+% Le poste reste au-dessus du nom (ordre imposé par \makecvheader dans ce fork)
+% mais en petites capitales discrètes : il se lit alors comme une accroche,
+% exactement comme le prénom au-dessus du nom sur le portfolio web.
+% Le .cls n'est pas modifié — il reste un fichier tiers remplaçable.
+%-------------------------------------------------------------------------------
+\renewcommand*{\headerpositionstyle}[1]{{\fontsize{10pt}{1em}\bodyfont\scshape\color{awesome} #1}}
+\renewcommand*{\headerfirstnamestyle}[1]{{\fontsize{26pt}{1em}\headerfontlight\color{graytext} #1}}
+\renewcommand*{\headerlastnamestyle}[1]{{\fontsize{26pt}{1em}\headerfont\bfseries\color{text} #1}}
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%	Comment any of the lines below if they are not required
+%-------------------------------------------------------------------------------
+% Available options: circle|rectangle,edge/noedge,left/right
+%\photo[circle,noedge,left]{./images/X2.jpg}
+%\position{Data Scientist}
+%\position{Data Miner{\enskip\textbar\enskip}Data Scientist}
+%\position{BI{\enskip\textbar\enskip}Data Analyst}
+%\position{Data Scientist{\enskip\textbar\enskip}Data Analyst}
+\name{Badihoui}{KAMAGATE}
+\position{AI Engineer{\enskip\textbar\enskip}Data Scientist}
+%\position{Chargé Data et Pilotage de la performance}
+
+% Un seul numéro : deux numéros dans un en-tête obligent le lecteur à choisir,
+% et personne n'appelle le second. Garder celui qu'on décroche.
+\mobile{(+225) 05 04 60 07 68}
+\email{kamagatejunior@gmail.com}
+\address{Abidjan, Côte d'Ivoire}
+
+\homepage{badihoui.github.io}
+%\twitter{@junior kamagate}
+
+% Le .cls réutilise cette valeur à la fois comme fin d'URL et comme texte
+% affiché : elle doit donc rester EXACTEMENT le segment final de l'URL publique
+% du profil (https://www.linkedin.com/in/badihoui-kamagate/). Ne pas l'embellir,
+% le lien casserait.
+\linkedin{badihoui-kamagate}
+\github{Badihoui}
+
+%\gitlab{Badihoui}
+% \stackoverflow{SO-id}{SO-name}
+% \twitter{@twit}
+% \skype{skype-id}
+% \reddit{reddit-id}
+% \medium{madium-id}
+% \googlescholar{googlescholar-id}{name-to-display}
+% \firstname and \lastname will be used
+% \googlescholar{googlescholar-id}{}
+
+
+%\quote{"Be the change that you want to see in the world"}
+%Soyez le changement que vous voulez voir dans le monde
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+% Print the header with above personal informations
+% Give optional argument to change alignment(C: center, L: left, R: right)
+\makecvheader[L]
+
+% Print the footer with 3 arguments(<left>, <center>, <right>)
+% Leave any of these blank if they are not needed
+\makecvfooter
+  {}
+  {}
+  {\thepage}
+%-------------------------------------------------------------------------------
+%	CV/RESUME CONTENT
+%	Each section is imported separately, open each file in turn to modify content
+%-------------------------------------------------------------------------------
+%\input{cv/conferences.tex}
+\input{cv/summary.tex}
+\input{cv/experience.tex}
+\input{cv/committees.tex}
+\input{cv/skills.tex}      % redéfinit cvskills ET cvhonors — doit venir avant
+\input{cv/education.tex}   % réutilise cvskills
+\input{cv/distinctions.tex} % réutilise cvhonors (redéfini dans committees.tex)
+
+\end{document}
